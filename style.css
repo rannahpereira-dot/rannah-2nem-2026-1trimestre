@@ -1,0 +1,23 @@
+body{
+ background-color: rgb(124, 80, 255);   
+}
+
+.titulo{
+    color: blue;
+    text-align: center;
+    font-size: 75px;
+
+}
+p{ 
+    color: rgb(182, 185, 185);
+    font: optional; 30px;
+    text-align: center;
+    justify-content: center;
+}
+
+.imagem{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    wwidht: 20%;
+}
